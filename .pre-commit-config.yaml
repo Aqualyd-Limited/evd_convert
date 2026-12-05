@@ -18,7 +18,7 @@ repos:
 
   # Format pyproject.toml file
   - repo: https://github.com/tox-dev/pyproject-fmt
-    rev: 50e0f3aee9dc5747a5f173f79a7417403c18dda6 # v2.30.3
+    rev: 02ef6d1c28994054a843e58604e1a343faa42987 # v2.31.2
     hooks:
       - id: pyproject-fmt
         args: ["--keep-full-version", "--no-generate-python-version-classifiers"]
@@ -37,7 +37,7 @@ repos:
 
   # Check for security issues in Github Action .yml files
   - repo: https://github.com/zizmorcore/zizmor-pre-commit
-    rev: c92afdf2c6ca336aaa8f39e2bd8d48f62dbd8e1f # v1.31.1
+    rev: 0eb9e4a60caf04df64b499ed1e8bef55f4440eae # v1.33.0
     hooks:
       - id: zizmor
         name: github Actions security checks
@@ -45,7 +45,7 @@ repos:
 
 # Check python coding using ruff
   - repo: https://github.com/astral-sh/ruff-pre-commit
-    rev: 38bfb07c0c64c304f47eb52090f8288150c77730 # v0.17.1
+    rev: 9026c9127e153371d7a78dfcb0c45ae2046a3d10 # v0.17.6
     hooks:
       - id: ruff-check
         args: ["--color", "always"]
